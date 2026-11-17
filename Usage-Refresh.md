@@ -1,0 +1,11 @@
+# Updating the snapshot
+
+[Dashboard](Usage-by-RTM) · [Methodology](Usage-Methodology)
+
+The private local generator has one repeatable entry point: `python3 usage-tracking/wiki.py update`. It refreshes accounting, freezes verified inputs, preserves unrelated wiki pages, renders replacement pages, validates reconciliation and pauses for fresh independent semantic/privacy review. No daemon or schedule is installed. A successful review attestation binds exact candidate tree, input hashes and generic commit metadata. Repeat the same command to publish that frozen reviewed candidate without refreshing it. The implementer cannot attest its own work. Automated checks do not replace independent review.
+
+Future task dispatches can be assigned before refresh through the persistent private mapping registry using public RTM IDs, a fixed phase, an opaque public task/feature ID and reviewed evidence. A synthetic private entry is `{"level":"thread","id":"synthetic-private-key","primary":"FR-001","phase":"implementation","reviewed":true,"evidence":"synthetic-dispatch"}`. Response/turn overrides take precedence independently for each dimension. Only the aggregate is published; private keys and evidence references remain local. Unknown historical assignments stay unallocated. Local tools and maps are never committed here.
+
+Positive walkthrough: prepare, review the TL;DR, all 55 RTM inventory rows and phase matrix, follow methodology/evidence, recompute the sanitized digest, obtain fresh review, then rerun the entry point. Verify the published revision and its actual Git timestamp. Measurement time is the importer observation; publication time is the confirmed wiki commit timestamp.
+
+Negative walkthrough: an unsafe label, corrupt source manifest, changed candidate, missing/same-agent/wrong-tree attestation or advanced remote parent causes failure before publication. Correct inputs and prepare a new candidate for new review. The previous published pointer remains authoritative on failed refresh/check/review/push. Publication uses an ordinary push; remote advancement requires regeneration/review, never force push. After an ambiguous push, remote identity is queried before acknowledging or retrying. A fresh readback clone independently checks the published content. This is an explicitly reviewed snapshot workflow, not unattended live reporting.
