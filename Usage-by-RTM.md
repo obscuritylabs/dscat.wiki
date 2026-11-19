@@ -68,11 +68,16 @@ Cells: Wallclock / dated known cost / current-list counterfactual / agents / sub
 
 | Bucket | Phase | Wallclock / dated known cost / current-list counterfactual / agents / subagents / turns / responses / total tokens |
 | --- | --- | --- |
+| shared | architecture | 67.6s / USD 0.0730480 / USD 0.0730480 / 1 / 1 / 1 / 7 / 189544 |
+| shared | implementation | 107.7s / USD 0.2838340 / USD 0.2838340 / 2 / 2 / 2 / 20 / 674021 |
+| shared | planning | 71.1s / USD 0.0767968 / USD 0.0767968 / 1 / 1 / 1 / 7 / 199776 |
+| shared | requirements | 70.9s / USD 0.0772752 / USD 0.0772752 / 1 / 1 / 1 / 7 / 194348 |
+| shared | review | 135.6s / USD 0.6064112 / USD 0.6064112 / 4 / 4 / 5 / 46 / 1793600 |
 | unallocated | architecture | 1793.6s / USD 2.7643352 / USD 2.7643352 / 10 / 10 / 11 / 199 / 11614738 |
-| unallocated | implementation | 443.1s / USD 0.6828572 / USD 0.6828572 / 2 / 2 / 3 / 37 / 1650371 |
+| unallocated | implementation | 804.1s / USD 0.8596628 / USD 0.8596628 / 2 / 2 / 3 / 47 / 2325637 |
 | unallocated | integration | 2190.0s / USD 0.6823448 / USD 1.4651592 / 7 / 7 / 9 / 153 / 5524218 |
 | unallocated | planning | 1204.8s / USD 1.5433692 / USD 1.8186816 / 9 / 9 / 10 / 118 / 5807348 |
 | unallocated | requirements | 1043.1s / USD 1.2800968 / USD 2.1385428 / 14 / 14 / 18 / 151 / 5708049 |
-| unallocated | review | 1375.7s / USD 3.6437980 / USD 4.6739792 / 34 / 34 / 36 / 325 / 12390292 |
-| unallocated | unknown | 13854.0s / USD 7.2929428 / USD 16.6296956 / 32 / 20 / 93 / 1263 / 93650895 |
-| unallocated | verification | 593.0s / USD 0.4079100 / USD 1.3140136 / 9 / 9 / 9 / 104 / 4019662 |
+| unallocated | review | 1463.6s / USD 3.7604984 / USD 4.7906796 / 35 / 35 / 37 / 334 / 12688179 |
+| unallocated | unknown | 15508.6s / USD 8.8126588 / USD 18.1494116 / 35 / 23 / 97 / 1401 / 103176089 |
+| unallocated | verification | 870.5s / USD 1.1695156 / USD 2.0756192 / 13 / 13 / 14 / 164 / 6502032 |

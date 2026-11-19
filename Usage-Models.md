@@ -6,4 +6,4 @@ Per-model time is Unknown. All models are exact allowlisted logged identifiers; 
 
 | Model | Wallclock / dated known cost / current-list counterfactual / agents / subagents / turns / responses / total tokens |
 | --- | --- |
-| gpt-6.1-sol | Unknown / USD 18.2976540 / USD 31.4872644 / 117 / 105 / 189 / 2350 / 140365573 |
+| gpt-6.1-sol | Unknown / USD 21.9898468 / USD 35.1794572 / 134 / 122 / 209 / 2654 / 156397579 |
